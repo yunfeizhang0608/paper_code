@@ -8,5 +8,3 @@ The paper has been accepted.
 
 - [arXiv](https://arxiv.org/abs/2401.10749)
 - [IEEE Xplore](https://ieeexplore.ieee.org/document/10415839)
-
-Please pay attention to Intelligent-Education.
